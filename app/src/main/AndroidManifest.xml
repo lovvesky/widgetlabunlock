@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="io.iftech.unlock">
+
+    <application
+        android:label="Widget Lab VIP Unlock"
+        android:icon="@android:drawable/sym_def_app_icon">
+
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+        <meta-data
+            android:name="xposeddescription"
+            android:value="Unlocks VIP/Premium in Widget Lab (io.iftech.android.box)" />
+        <meta-data
+            android:name="xposedminversion"
+            android:value="93" />
+
+    </application>
+
+</manifest>
