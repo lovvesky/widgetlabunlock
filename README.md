@@ -51,9 +51,8 @@ LSPosed-модуль для разблокировки VIP/Premium в прило
    - Открой **LSPosed Manager** → Модули
    - Включи **Widget Lab VIP Unlock**
    - В scope выбери **Widget Lab** (`io.iftech.android.box`)
-   - Перезагрузи устройство (или принудительно останови приложение)
 
-4. **Открой Widget Lab** — премиум должен быть активен.
+4. **Открой Widget Lab** — войди в аккаунт, премиум должен быть активен.
 
 ### Структура проекта
 
@@ -77,7 +76,7 @@ lsposed-module/
 
 ### Лицензия
 
-MIT License — используй и modify на здоровье.
+MIT License — используй и модифицируй на здоровье.
 
 ---
 
@@ -119,9 +118,8 @@ This module hooks 5 key methods to unlock premium:
    - Open **LSPosed Manager** → Modules
    - Enable **Widget Lab VIP Unlock**
    - In scope, select **Widget Lab** (`io.iftech.android.box`)
-   - Reboot device (or force stop the app)
 
-4. **Open Widget Lab** — premium should be unlocked.
+4. **Open Widget Lab** — log-in to account, premium should be unlocked.
 
 ### Project Structure
 
@@ -148,18 +146,6 @@ lsposed-module/
 MIT License — feel free to use and modify.
 
 ---
-
-## Screenshots
-
-*Add screenshots of the module in action here*
-
-| Before | After |
-|--------|-------|
-| ![Before](screenshots/before.png) | ![After](screenshots/after.png) |
-
-## Contributing
-
-Pull requests welcome! For major changes, please open an issue first.
 
 ## Acknowledgments
 
